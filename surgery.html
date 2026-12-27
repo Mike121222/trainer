@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хирургия — МедТренажёр</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <div class="quiz-header">
+      <a href="index.html" class="btn-back">← Назад</a>
+      <h1>🔪 Хирургия</h1>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-text">
+        <span id="currentQ">1</span> / <span id="totalQ">25</span>
+      </div>
+    </div>
+
+    <div class="quiz-body" id="quizBody">
+      <div class="question-text" id="questionText"></div>
+      <div class="options" id="optionsContainer"></div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+
+    <div class="quiz-footer">
+      <button class="btn-next" id="btnNext" disabled>Далее →</button>
+    </div>
+
+    <div class="results" id="results" style="display:none;">
+      <h2>Результат</h2>
+      <div class="score-circle" id="scoreCircle"></div>
+      <p id="scoreText"></p>
+      <p id="scoreComment"></p>
+      <div class="results-actions">
+        <button class="btn-restart" id="btnRestart">Пройти заново</button>
+        <a href="index.html" class="btn-menu">К выбору раздела</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="surgery.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
