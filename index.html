@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>МедТренажёр — Тренажёр для студентов-медиков</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #e0e0e0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #aaa;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .menu-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-6px);
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .menu-card .icon {
+      font-size: 48px;
+      margin-bottom: 4px;
+    }
+
+    .menu-card h2 {
+      font-size: 20px;
+      color: #fff;
+    }
+
+    .menu-card p {
+      font-size: 13px;
+      color: #999;
+      line-height: 1.5;
+    }
+
+    .menu-card .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      color: #ccc;
+      margin-top: 4px;
+    }
+
+    /* Card accent colors */
+    .card-anatomy:hover { border-color: #4361ee; box-shadow: 0 12px 32px rgba(67, 97, 238, 0.25); }
+    .card-surgery:hover  { border-color: #e63946; box-shadow: 0 12px 32px rgba(230, 57, 70, 0.25); }
+    .card-nursing:hover  { border-color: #2ec4b6; box-shadow: 0 12px 32px rgba(46, 196, 182, 0.25); }
+    .card-latin:hover    { border-color: #f4a261; box-shadow: 0 12px 32px rgba(244, 162, 97, 0.25); }
+
+    footer {
+      margin-top: 60px;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🩺 МедТренажёр</h1>
+  <p class="subtitle">Выберите раздел для начала тестирования</p>
+
+  <div class="menu-grid">
+
+    <a href="anatomy.html" class="menu-card card-anatomy">
+      <span class="icon">🦴</span>
+      <h2>Анатомия</h2>
+      <p>Остеология, артрология, миология, топсография</p>
+      <span class="badge">25 вопросов</span>
+    </a>
+
+    <a href="surgery.html" class="menu-card card-surgery">
+      <span class="icon">🔪</span>
+      <h2>Хирургия</h2>
+      <p>Общая и частная хирургия, неотложные состояния</p>
+      <span class="badge">25 вопросов</span>
+    </a>
+
+    <a href="nursing.html" class="menu-card card-nursing">
+      <span class="icon">💉</span>
+      <h2>Основы сестринского дела</h2>
+      <p>Асептика, аналгезия, манипуляции, измерение ЖЦ и пульса</p>
+      <span class="badge">25 вопросов</span>
+    </a>
+
+    <a href="latin.html" class="menu-card card-latin">
+      <span class="icon">📜</span>
+      <h2>Латинский язык</h2>
+      <p>Нomenклатура, грамматика, дефиниции, терминология</p>
+      <span class="badge">25 вопросов</span>
+    </a>
+
+  </div>
+
+  <footer>МедТренажёр &copy; 2026 &mdash; для учебных целей</footer>
+
+</body>
+</html>
